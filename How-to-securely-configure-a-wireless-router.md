@@ -1,7 +1,7 @@
 That wireless router that is in your living is essentially the core of your entire home network. Almost all your devices are linked to it and your modem to connect to the Internet. If you do not protect it properly, then all things that connect wirelessly to it are potentially vulnerable to attack.
 
 
-There are small and simple measures that can be taken to secure a router. If you do, online security is not fully guaranteed - it threatens malware and other Web-based threats, but not doing so is like leaving the chicken house door open in an area where you simply do not know if there are foxes or not. It is always better to err on the side of caution. Enterprise routers are basic product for any business/enterprise.
+There are small and simple measures that can be taken to secure a router. If you do, online security is not fully guaranteed - it threatens malware and other Web-based threats, but not doing so is like leaving the chicken house door open in an area where you simply do not know if there are foxes or not. It is always better to err on the side of caution. [Enterprise routers](https://www.fieldengineer.com/blogs/top-seven-enterprise-router-vendors-consider-2018/) are basic product for any business/enterprise.
 
 
 Each router creates a model that offers different features and presents a different interface, making it difficult to give precise instructions on how to configure one. However, almost all have a basic set of security settings accessible through the router's management interface.
